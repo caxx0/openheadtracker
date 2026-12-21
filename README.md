@@ -4,6 +4,7 @@ OpenHeadTracker est une application Android qui utilise la caméra frontale pour
 
 ## Fonctionnalités
 
+- Application écrite en Kotlin avec Gradle.
 - Aperçu de la caméra frontale avec CameraX.
 - Détection du visage avec ML Kit, optimisée pour les appareils anciens.
 - Calibration de la position neutre.
@@ -14,6 +15,7 @@ OpenHeadTracker est une application Android qui utilise la caméra frontale pour
 ## Prérequis
 
 - Android 6.0 ou supérieur, avec une caméra frontale.
+- JDK 17 ou supérieur et Android SDK 35 pour compiler sous Linux.
 - Un PC Linux avec OpenTrack.
 - Le téléphone et le PC sur le même réseau local.
 
